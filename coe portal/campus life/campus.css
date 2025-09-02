@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@500&family=Poppins:wght@200;300;500&display=swap');
+
+:root {
+    --dark: #1F1F1F;
+    --light: rgb(245, 245, 245);
+    --text-blue: #041a36;
+    --text-grey: #b2b2b2;
+    --yellow: #ffb700;
+    --pink: rgb(239, 99, 123);
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+body {
+    background: var(--light);
+}
+header {
+    width: 100%;
+    padding: 20px;
+    box-shadow: 0pt 2pt 2px rgb(208, 208, 208);
+    position: fixed;
+    background: var(--light);
+}
+.logo h1 {
+    color: var(--yellow);
+    font-size: 25px;
+}
+.logo h1 .span1 {
+    color: var(--text-blue);
+}
+.logo h1 .span2 {
+    color: var(--pink);
+}
+.main{
+    padding-top: 100px;
+}
+.main h2{
+    text-align: center;
+    font-size: 2rem;
+}
+.main h2 .span1{
+    color: var(--yellow);
+}
+.main h2 .span2{
+    color:rgb(239, 99, 123);
+}
+section .sec{
+    height: 25rem;
+    padding: 2rem;
+    display: flex;
+    gap: 2rem;
+}
+section .sec .pic-left{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+section .sec .pic-left img{
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+}
+section .sec .pic-left button{
+    height: 50%;
+}
+section .sec .pic-left .left{
+    border-top-left-radius: 50%;
+    border-bottom-left-radius: 50%;
+    border: none;
+    background: var(--text-grey);
+}
+section .sec .pic-left .right{
+    border-top-right-radius: 50%;
+    border-bottom-right-radius: 50%;
+    border: none;
+    background: var(--text-grey);
+}
+section .sec .info-right{
+    width: 50%;
+    height: 100%;
+    overflow-y: scroll;
+}
+section .sec .info-right::-webkit-scrollbar {
+    width: 6px;
+}
+section .sec .info-right::-webkit-scrollbar-thumb {
+    background: linear-gradient(transparent,transparent, var(--yellow));
+    border-radius: 6px;
+}
+section .sec .info-right h4{
+    font-size: 1.4rem;
+    position: sticky;
+}
+section .sec .info-right small{
+    color: #b2b2b2;
+    font-size: 14px;
+}
+section .sec .info-right p{
+    padding: 1rem 0px;
+}
+section .sec .info-right button{
+    padding: .5rem 1rem;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(transparent, var(--pink));
+    margin-bottom: 1rem;
+}
+section .sec .info-right button:hover{
+    transform: translateY(-5px);
+    cursor: pointer;
+}
+footer {
+    /* position: absolute; */
+    bottom: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background: var(--text-blue);
+    color: var(--text-grey);
+}
+footer p {
+    font-size: 14px;
+}
+footer .logo h1 .span1 {
+    color: var(--text-grey);
+}
